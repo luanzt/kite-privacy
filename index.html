@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kite — Privacy Policy / Chính sách quyền riêng tư</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --card: #f7f8fa;
+        --ink: #1a1c1f;
+        --muted: #5b6069;
+        --line: #e4e7ec;
+        --brand: #2563eb;
+        --radius: 14px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0e1013;
+          --card: #16191e;
+          --ink: #eceef1;
+          --muted: #9aa0a9;
+          --line: #262a30;
+          --brand: #5b9dff;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+        line-height: 1.65;
+        font-size: 17px;
+      }
+      .wrap {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 40px 22px 80px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin-bottom: 8px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 700;
+        font-size: 20px;
+      }
+      .kite {
+        width: 26px;
+        height: 26px;
+        display: inline-block;
+      }
+      .toggle {
+        display: inline-flex;
+        align-items: center;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        overflow: hidden;
+      }
+      .globe {
+        width: 17px;
+        height: 17px;
+        color: var(--muted);
+        margin-left: 12px;
+        flex: none;
+      }
+      .toggle button {
+        appearance: none;
+        border: 0;
+        background: transparent;
+        color: var(--muted);
+        font: inherit;
+        font-size: 14px;
+        font-weight: 600;
+        padding: 7px 16px;
+        cursor: pointer;
+      }
+      .toggle button[aria-pressed="true"] {
+        background: var(--brand);
+        color: #fff;
+      }
+      h1 {
+        font-size: 30px;
+        line-height: 1.2;
+        margin: 26px 0 6px;
+      }
+      .eff {
+        color: var(--muted);
+        font-size: 15px;
+        margin: 0 0 26px;
+      }
+      h2 {
+        font-size: 20px;
+        margin: 34px 0 10px;
+      }
+      p { margin: 12px 0; }
+      ul { margin: 12px 0; padding-left: 22px; }
+      li { margin: 7px 0; }
+      a { color: var(--brand); }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 16px 20px;
+        margin: 18px 0;
+      }
+      .card strong { color: var(--ink); }
+      .lead { font-size: 18px; }
+      footer {
+        margin-top: 46px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+      }
+      [data-lang] { display: none; }
+      [data-lang].active { display: block; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <span class="brand">
+          <svg class="kite" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2 4 10l8 12 8-12-8-8Z" stroke="currentColor"
+              stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M12 2v20M4 10h16" stroke="currentColor" stroke-width="1.6" />
+          </svg>
+          Kite
+        </span>
+        <div class="toggle" role="group" aria-label="Language / Ngôn ngữ">
+          <svg class="globe" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6" />
+            <path d="M3 12h18M12 3c2.5 2.5 3.8 5.7 3.8 9S14.5 18.5 12 21c-2.5-2.5-3.8-5.7-3.8-9S9.5 5.5 12 3Z"
+              stroke="currentColor" stroke-width="1.6" />
+          </svg>
+          <button id="btn-en" aria-pressed="true">English</button>
+          <button id="btn-vi" aria-pressed="false">Tiếng Việt</button>
+        </div>
+      </header>
+
+      <!-- ============================ ENGLISH ============================ -->
+      <section data-lang="en" class="active">
+        <h1>Privacy Policy</h1>
+        <p class="eff">Last updated: 8 August 2026</p>
+
+        <p class="lead">
+          Kite is an offline-first habit and goal tracker. It has
+          <strong>no account and no sign-in</strong>, and everything you
+          create stays on your device. This policy explains what that means and
+          the limited, anonymous diagnostic data the app sends to keep it
+          stable.
+        </p>
+
+        <div class="card">
+          <p style="margin:0">
+            <strong>The short version.</strong> Your trackers, entries, notes,
+            values, and dates never leave your device (except through the
+            optional iCloud backup you turn on yourself). We do not sell your
+            data, show ads, or ask you to log in. The only data that leaves your
+            device is anonymous analytics and crash reports that cannot identify
+            you or reveal what you track.
+          </p>
+        </div>
+
+        <h2>1. Data stored on your device</h2>
+        <p>
+          Kite keeps all of your content in a private database on your phone or
+          tablet:
+        </p>
+        <ul>
+          <li>Trackers you create (name, icon, unit, goal, dates, reminders)</li>
+          <li>Entries you log, including values and notes</li>
+          <li>Milestones and progress</li>
+          <li>App settings such as theme and language</li>
+        </ul>
+        <p>
+          This information is <strong>not transmitted to us or any server</strong>.
+          If you delete the app, this on-device data is removed with it.
+        </p>
+
+        <h2>2. Optional iCloud Sync &amp; Backup (iOS only)</h2>
+        <p>
+          On iPhone and iPad you can turn on iCloud Sync &amp; Backup in
+          Settings. When enabled, an encrypted copy of your Kite data is stored
+          in <strong>your own private iCloud account</strong> so you can restore
+          it or sync across your devices. We never see or have access to this
+          data — it lives entirely within Apple iCloud, governed by
+          <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.
+          This feature is off by default.
+        </p>
+
+        <h2>3. Analytics and crash diagnostics</h2>
+        <p>
+          In the public release version only, Kite uses Google Firebase
+          (Analytics and Crashlytics) and Sentry to understand which features
+          are used and to detect crashes. These tools are
+          <strong>disabled entirely in development builds</strong>.
+        </p>
+        <p>What is collected is deliberately limited and anonymous:</p>
+        <ul>
+          <li>
+            <strong>Usage events</strong> — for example that a screen was viewed
+            or that a tracker was created or an entry was logged, together with
+            the tracker <em>type</em> (habit, target, average, or project).
+          </li>
+          <li>
+            <strong>Crash and error reports</strong> — technical diagnostics such
+            as the error, a stack trace, and device state at the time of a crash.
+          </li>
+          <li>
+            <strong>Standard app/device information</strong> collected
+            automatically by these services — such as an app-instance identifier,
+            device model, operating-system version, and approximate region
+            (country, derived from IP address).
+          </li>
+        </ul>
+        <div class="card">
+          <p style="margin:0">
+            <strong>We never send your personal content.</strong> Analytics and
+            crash reports <em>never</em> include tracker names, notes, logged
+            values, dates, or record identifiers. Personally identifiable
+            information is switched off (<code>sendDefaultPii = false</code>).
+          </p>
+        </div>
+
+        <h2>4. Notifications</h2>
+        <p>
+          Reminders are scheduled locally on your device. They are not sent
+          through any server, and setting a reminder does not transmit any data
+          about you.
+        </p>
+
+        <h2>5. Children</h2>
+        <p>
+          Kite is a general-audience productivity app. It does not knowingly
+          collect personal information from children, and it requires no account
+          or personal details to use.
+        </p>
+
+        <h2>6. Your choices</h2>
+        <ul>
+          <li>
+            Leave iCloud Sync off (the default) to keep all data solely on your
+            device.
+          </li>
+          <li>
+            Limit ad/analytics tracking through your device settings (iOS
+            App Tracking &amp; "Allow Apps to Request to Track"; Android "Delete
+            advertising ID").
+          </li>
+          <li>
+            Delete the app at any time to remove all on-device data.
+          </li>
+        </ul>
+
+        <h2>7. Changes to this policy</h2>
+        <p>
+          We may update this policy as the app evolves. Material changes will be
+          reflected here with a new "Last updated" date.
+        </p>
+
+        <h2>8. Contact</h2>
+        <p>
+          Questions about this policy? Email
+          <a href="mailto:luannt191@gmail.com">luannt191@gmail.com</a>.
+        </p>
+      </section>
+
+      <!-- ============================ VIETNAMESE ============================ -->
+      <section data-lang="vi">
+        <h1>Chính sách quyền riêng tư</h1>
+        <p class="eff">Cập nhật lần cuối: ngày 8 tháng 8 năm 2026</p>
+
+        <p class="lead">
+          Kite là ứng dụng theo dõi thói quen và mục tiêu, hoạt động
+          <strong>ưu tiên ngoại tuyến</strong>. Ứng dụng
+          <strong>không có tài khoản và không cần đăng nhập</strong>; mọi thứ
+          bạn tạo ra đều được lưu trên chính thiết bị của bạn. Chính sách này
+          giải thích điều đó có nghĩa là gì, cùng với một lượng nhỏ dữ liệu chẩn
+          đoán ẩn danh mà ứng dụng gửi đi để giữ cho app luôn ổn định.
+        </p>
+
+        <div class="card">
+          <p style="margin:0">
+            <strong>Tóm tắt nhanh.</strong> Các tracker, mục nhật ký, ghi chú,
+            giá trị và ngày tháng của bạn không bao giờ rời khỏi thiết bị (ngoại
+            trừ khi bạn tự bật tính năng sao lưu iCloud tùy chọn). Chúng tôi
+            không bán dữ liệu, không hiển thị quảng cáo và không yêu cầu bạn đăng
+            nhập. Dữ liệu duy nhất rời khỏi thiết bị là số liệu phân tích ẩn danh
+            và báo cáo sự cố — những dữ liệu này không thể nhận dạng bạn hay tiết
+            lộ những gì bạn đang theo dõi.
+          </p>
+        </div>
+
+        <h2>1. Dữ liệu lưu trên thiết bị của bạn</h2>
+        <p>
+          Kite lưu toàn bộ nội dung của bạn trong một cơ sở dữ liệu riêng tư
+          ngay trên điện thoại hoặc máy tính bảng:
+        </p>
+        <ul>
+          <li>Các tracker bạn tạo (tên, biểu tượng, đơn vị, mục tiêu, ngày, nhắc nhở)</li>
+          <li>Các mục bạn ghi lại, bao gồm cả giá trị và ghi chú</li>
+          <li>Cột mốc và tiến độ</li>
+          <li>Cài đặt ứng dụng như giao diện và ngôn ngữ</li>
+        </ul>
+        <p>
+          Những thông tin này <strong>không được truyền về cho chúng tôi hay bất
+          kỳ máy chủ nào</strong>. Nếu bạn gỡ ứng dụng, dữ liệu trên máy cũng sẽ
+          bị xóa theo.
+        </p>
+
+        <h2>2. Đồng bộ &amp; Sao lưu iCloud (tùy chọn, chỉ trên iOS)</h2>
+        <p>
+          Trên iPhone và iPad, bạn có thể bật Đồng bộ &amp; Sao lưu iCloud trong
+          phần Cài đặt. Khi được bật, một bản sao dữ liệu Kite của bạn sẽ được
+          lưu trong <strong>tài khoản iCloud riêng của chính bạn</strong> để bạn
+          có thể khôi phục hoặc đồng bộ giữa các thiết bị. Chúng tôi hoàn toàn
+          không nhìn thấy hay truy cập được dữ liệu này — nó nằm hoàn toàn trong
+          Apple iCloud và được điều chỉnh bởi
+          <a href="https://www.apple.com/legal/privacy/">Chính sách quyền riêng
+          tư của Apple</a>. Tính năng này mặc định tắt.
+        </p>
+
+        <h2>3. Số liệu phân tích và chẩn đoán sự cố</h2>
+        <p>
+          Chỉ trong phiên bản phát hành công khai, Kite sử dụng Google Firebase
+          (Analytics và Crashlytics) cùng Sentry để hiểu những tính năng nào
+          đang được dùng và để phát hiện sự cố. Các công cụ này
+          <strong>bị tắt hoàn toàn trong các bản dựng phát triển</strong>.
+        </p>
+        <p>Dữ liệu được thu thập là có chủ đích, hạn chế và ẩn danh:</p>
+        <ul>
+          <li>
+            <strong>Sự kiện sử dụng</strong> — ví dụ như việc một màn hình được
+            mở, một tracker được tạo hay một mục được ghi lại, kèm theo
+            <em>loại</em> tracker (thói quen, mục tiêu, trung bình, hoặc dự án).
+          </li>
+          <li>
+            <strong>Báo cáo sự cố và lỗi</strong> — các thông tin kỹ thuật như
+            lỗi phát sinh, dấu vết ngăn xếp (stack trace) và trạng thái thiết bị
+            tại thời điểm xảy ra sự cố.
+          </li>
+          <li>
+            <strong>Thông tin ứng dụng/thiết bị tiêu chuẩn</strong> được các dịch
+            vụ này tự động thu thập — chẳng hạn mã định danh phiên bản ứng dụng,
+            model thiết bị, phiên bản hệ điều hành và khu vực gần đúng (quốc gia,
+            suy ra từ địa chỉ IP).
+          </li>
+        </ul>
+        <div class="card">
+          <p style="margin:0">
+            <strong>Chúng tôi không bao giờ gửi nội dung cá nhân của bạn.</strong>
+            Số liệu phân tích và báo cáo sự cố <em>không bao giờ</em> chứa tên
+            tracker, ghi chú, giá trị đã ghi, ngày tháng hay mã định danh bản
+            ghi. Thông tin nhận dạng cá nhân được tắt
+            (<code>sendDefaultPii = false</code>).
+          </p>
+        </div>
+
+        <h2>4. Thông báo</h2>
+        <p>
+          Các lời nhắc được lên lịch cục bộ ngay trên thiết bị của bạn. Chúng
+          không đi qua bất kỳ máy chủ nào, và việc đặt một lời nhắc không truyền
+          đi bất kỳ dữ liệu nào về bạn.
+        </p>
+
+        <h2>5. Trẻ em</h2>
+        <p>
+          Kite là ứng dụng năng suất dành cho đối tượng phổ thông. Ứng dụng không
+          cố ý thu thập thông tin cá nhân từ trẻ em và không yêu cầu tài khoản
+          hay thông tin cá nhân nào để sử dụng.
+        </p>
+
+        <h2>6. Lựa chọn của bạn</h2>
+        <ul>
+          <li>
+            Để tắt Đồng bộ iCloud (mặc định) nhằm giữ toàn bộ dữ liệu chỉ trên
+            thiết bị của bạn.
+          </li>
+          <li>
+            Giới hạn việc theo dõi quảng cáo/phân tích thông qua cài đặt thiết bị
+            (trên iOS: App Tracking &amp; "Cho phép ứng dụng yêu cầu theo dõi";
+            trên Android: "Xóa ID quảng cáo").
+          </li>
+          <li>
+            Gỡ ứng dụng bất cứ lúc nào để xóa toàn bộ dữ liệu trên máy.
+          </li>
+        </ul>
+
+        <h2>7. Thay đổi chính sách</h2>
+        <p>
+          Chúng tôi có thể cập nhật chính sách này khi ứng dụng phát triển. Những
+          thay đổi quan trọng sẽ được phản ánh tại đây kèm theo ngày "Cập nhật
+          lần cuối" mới.
+        </p>
+
+        <h2>8. Liên hệ</h2>
+        <p>
+          Có thắc mắc về chính sách này? Hãy gửi email tới
+          <a href="mailto:luannt191@gmail.com">luannt191@gmail.com</a>.
+        </p>
+      </section>
+
+      <footer>
+        <span data-lang="en" class="active">Kite — Habit Tracker &amp; Goals. This app has no backend; your data stays on your device.</span>
+        <span data-lang="vi">Kite — Habit Tracker &amp; Goals. Ứng dụng không có máy chủ; dữ liệu của bạn nằm trên thiết bị của bạn.</span>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        var btnEn = document.getElementById("btn-en");
+        var btnVi = document.getElementById("btn-vi");
+        function setLang(lang) {
+          document.documentElement.lang = lang;
+          btnEn.setAttribute("aria-pressed", String(lang === "en"));
+          btnVi.setAttribute("aria-pressed", String(lang === "vi"));
+          document.querySelectorAll("[data-lang]").forEach(function (el) {
+            el.classList.toggle("active", el.getAttribute("data-lang") === lang);
+          });
+          try { localStorage.setItem("kite-privacy-lang", lang); } catch (e) {}
+        }
+        btnEn.addEventListener("click", function () { setLang("en"); });
+        btnVi.addEventListener("click", function () { setLang("vi"); });
+        var saved;
+        try { saved = localStorage.getItem("kite-privacy-lang"); } catch (e) {}
+        if (!saved) {
+          saved = (navigator.language || "en").toLowerCase().indexOf("vi") === 0 ? "vi" : "en";
+        }
+        setLang(saved);
+      })();
+    </script>
+  </body>
+</html>
